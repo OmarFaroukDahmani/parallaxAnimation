@@ -5,9 +5,6 @@
   --text-light: #ffffff;
   --font-primary: 'Helvetica Neue', Arial, sans-serif;
   --font-monospace: 'Courier New', Courier, monospace;
-  
-  /* Controls the scroll distance over which the animation occurs */
-  --animation-distance: 600px; 
 }
 
 *, *::before, *::after {
@@ -19,6 +16,10 @@ body {
   font-family: var(--font-primary);
   background-color: var(--background-dark);
   color: var(--text-dark);
+}
+
+.page-container {
+  position: relative;
 }
 
 .sticky-animation-container {
@@ -37,38 +38,19 @@ body {
   width: 100%;
   background-color: var(--background-light);
   z-index: 1;
-  display: flex; 
+  display: flex;
   justify-content: center;
-  align-items: center; 
+  align-items: center;
 }
 
 .parallax-wrapper {
   position: relative;
   width: 100%;
   max-width: 1100px;
+  padding: 0 20px;
   will-change: transform;
 }
-.about-me-text {
-  text-align: center;
-  max-width: 600px;
-  margin: 150px auto;
-  padding: 40px;
-  border-radius: 20px;
-  background: #fff;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-}
 
-.about-me-text h2 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  color: #111;
-}
-
-.about-me-text p {
-  font-size: 1.1rem;
-  color: #555;
-  line-height: 1.6;
-}
 
 
 .split-curtain {
@@ -84,19 +66,19 @@ body {
   will-change: transform;
 }
 
-.split-curtain.top { 
-  top: 0; 
-  align-items: flex-end; 
+.split-curtain.top {
+  top: 0;
+  align-items: flex-end;
 }
 
-.split-curtain.bottom { 
-  bottom: 0; 
-  align-items: flex-start; 
+.split-curtain.bottom {
+  bottom: 0;
+  align-items: flex-start;
 }
 
 .parallax-text {
   font-family: var(--font-monospace);
-  font-size: clamp(4rem, 18vw, 12rem); 
+  font-size: clamp(4rem, 18vw, 12rem);
   font-weight: bold;
   margin: 0;
   color: var(--text-light);
@@ -104,18 +86,12 @@ body {
   user-select: none;
 }
 
-.split-curtain.top .parallax-text { 
-  clip-path: inset(0 0 50% 0); 
-  transform: translateY(50.5%); 
+.split-curtain.top .parallax-text {
+  clip-path: inset(0 0 50% 0);
+  transform: translateY(50.5%);
 }
 
-.split-curtain.bottom .parallax-text { 
-  clip-path: inset(50% 0 0 0); 
-  transform: translateY(-50.5%); 
-}
-
-/* The height of this spacer determines how long you scroll before the animation is complete.*/
-.scroll-spacer {
-  height: var(--animation-distance);
-  height: calc(var(--animation-distance) + 50vh); 
+.split-curtain.bottom .parallax-text {
+  clip-path: inset(50% 0 0 0);
+  transform: translateY(-50.5%);
 }
