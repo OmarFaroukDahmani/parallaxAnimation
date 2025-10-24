@@ -38,7 +38,7 @@ function Parallax({ children, curtainText = "Parallax", animationDistance = 600 
           style={{ transform: `translateY(-${curtainTranslate}vh)` }}
         >
           <h1 className="parallax-text" style={{ opacity: textOpacity }}>
-            {curtainText}
+            {curtainText}z
           </h1>
         </div>
         
